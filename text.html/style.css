@@ -1,0 +1,65 @@
+body{
+    background-color:#2C3E50;
+    color: #fff;
+}
+.image{
+    border-radius: 90%;
+    margin-left: 30%;
+}
+#acceuil{
+    color: blue;
+    font-style: normal;
+    text-decoration: none;
+}
+#aspiration{
+    color: white;
+}
+.img{
+    border-radius: 40%;
+}
+.table{
+    margin-left: 15%;
+}
+.YVAN_PARFAIT{
+    font-size: 64px;
+}
+.reve{
+    font-size: 24px;
+    font-style: italic;
+}
+.table2{
+    margin-bottom: 5%;
+    margin-left: 5%;
+}
+.table4{
+    margin-bottom: 5%;
+    font-size: 24px;
+    margin-left: 5%;
+}
+.table4{
+    margin-bottom: 5%;
+    border-style: dotted;
+    margin-left: 5%;
+}
+.table5{
+    margin-bottom: 5%;
+    border-style: dotted;
+    margin-left: 5%;
+}
+.table6{
+    margin-bottom: 5%;
+    border-style: double;
+    margin-left: 5%;
+}
+.table7{
+    margin-bottom: 5%;
+    border-style: hidden;
+    margin-left: 5%;
+}
+.table3{
+    font-size: 24px;
+    margin-left: 5%;
+}
+.table8{
+    margin-left: 5%;
+}
